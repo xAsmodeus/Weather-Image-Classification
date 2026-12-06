@@ -129,15 +129,7 @@ MIT [License](LICENSE/)
 
 ## 🙌 Credits
 
-| Sources |
-|--------|
-| https://www.youtube.com/watch?v=oHGVDtgGbGo | 
-| https://www.youtube.com/watch?v=FXKMmilL70w |
-| https://community.deeplearning.ai/t/include-top-parameter-and-usage-of-custom-model-for-transfer-learning/260359/3 |
-| https://www.youtube.com/watch?v=F8uFAkHfK18 |
-| https://www.geeksforgeeks.org/top-pre-trained-models-for-image-classification/ |
-| https://chatgpt.com |
-| https://gemini.google.com |
+Available on [credits.txt](credits.txt/) 
 
 ---
 
